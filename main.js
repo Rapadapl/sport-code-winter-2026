@@ -1,0 +1,53 @@
+// Обратный отсчёт до старта чемпионата: 26 декабря 2026, Хабаровск (UTC+10).
+(function () {
+  var target = new Date('2026-12-26T00:00:00+10:00').getTime();
+  var fields = document.querySelectorAll('[data-cd]');
+  var labels = document.querySelectorAll('[data-cd-label]');
+
+  if (!fields.length) return;
+
+  var forms = {
+    days: ['день', 'дня', 'дней'],
+    hours: ['час', 'часа', 'часов'],
+    minutes: ['минута', 'минуты', 'минут'],
+    seconds: ['секунда', 'секунды', 'секунд']
+  };
+
+  function plural(n, list) {
+    var mod10 = n % 10;
+    var mod100 = n % 100;
+    if (mod10 === 1 && mod100 !== 11) return list[0];
+    if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return list[1];
+    return list[2];
+  }
+
+  function pad(n) {
+    return n < 10 ? '0' + n : String(n);
+  }
+
+  function render() {
+    var left = target - Date.now();
+    if (left < 0) left = 0;
+
+    var total = Math.floor(left / 1000);
+    var values = {
+      days: Math.floor(total / 86400),
+      hours: Math.floor((total % 86400) / 3600),
+      minutes: Math.floor((total % 3600) / 60),
+      seconds: total % 60
+    };
+
+    for (var i = 0; i < fields.length; i++) {
+      var key = fields[i].getAttribute('data-cd');
+      fields[i].textContent = pad(values[key]);
+    }
+
+    for (var j = 0; j < labels.length; j++) {
+      var name = labels[j].getAttribute('data-cd-label');
+      labels[j].textContent = plural(values[name], forms[name]);
+    }
+  }
+
+  render();
+  setInterval(render, 1000);
+})();
