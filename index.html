@@ -111,7 +111,7 @@
         <h2 id="teams-title">Команды и зачёты</h2>
         <p class="section__lead">Зачёт выбирается в форме регистрации переключателем: школьный — если вы ещё учитесь в школе, общий — для всех остальных.</p>
       </div>
-      <a class="btn" href="https://forms.yandex.ru/" data-form-link>Зарегистрироваться</a>
+      <a class="btn" href="https://forms.yandex.ru/cloud/6b164bbcc45c0794bbc9bd97" data-form-link>Зарегистрироваться</a>
     </div>
 
     <div class="cards cards--teams">
@@ -173,7 +173,7 @@
         <h3 class="city__name">Владивосток</h3>
         <dl class="city__meta">
           <div><dt>Часовой пояс</dt><dd>UTC+10</dd></div>
-          <div><dt>Площадка</dt><dd>уточняется</dd></div>
+          <div><dt>Площадка</dt><dd>ДВФУ</dd></div>
         </dl>
         <ul class="city__rows">
           <li><span>Регистрация на площадке</span><span>Время уточняется</span></li>
@@ -211,7 +211,23 @@
       <div class="apply__body">
         <h2 id="register-title">Заявка на участие</h2>
         <p>Регистрация идёт через Яндекс Форму и занимает пару минут. После отправки формы мы свяжемся с вами по указанной соцсети и выдадим доступ к соревновательной платформе.</p>
-        <a class="btn" href="https://forms.yandex.ru/" data-form-link>Зарегистрироваться</a>
+        <a class="btn" href="https://forms.yandex.ru/cloud/6b164bbcc45c0794bbc9bd97" data-form-link>Зарегистрироваться</a>
+        <details class="apply__details">
+          <summary>Что спросит форма</summary>
+          <ol>
+            <li>Город</li>
+            <li>Школьная или студенческая (взрослая) команда</li>
+            <li>ФИО ответственного взрослого</li>
+            <li>Контакт ответственного взрослого</li>
+            <li>Аббревиатура учебного заведения (или прочерк)</li>
+            <li>Название команды</li>
+            <li>Telegram для связи (или username VK, MAX)</li>
+            <li>Почта от Яндекс Контеста</li>
+            <li>Участники: ФИО, возраст и логин (никнейм) в проверяющей системе</li>
+            <li>Согласие на обработку персональных данных</li>
+          </ol>
+          <p>Для школьных команд форма также просит подтверждение совершеннолетнего представителя: учителя или куратора, либо родителя одного из участников.</p>
+        </details>
         <p class="apply__note">Отправляя форму, вы соглашаетесь на обработку персональных данных по <a href="privacy.html">правилам обработки персональных данных</a>.</p>
       </div>
     </div>
@@ -220,32 +236,12 @@
   <section class="partners" id="partners" aria-labelledby="partners-title">
     <div class="partners__inner">
       <h2 id="partners-title">Партнёры</h2>
-      <ul class="partners__grid">
-        <li class="partner">
-          <div class="partner__logo"><img src="assets/partners/shkola21.svg" alt="Школа 21" width="80" height="80"></div>
-          <p class="partner__caption">«Школа 21» — бесплатная школа цифровых технологий от Сбера</p>
-        </li>
-        <li class="partner">
-          <div class="partner__logo"><img src="assets/partners/altplus.svg" alt="ALT+" width="187" height="80"></div>
-          <p class="partner__caption">ALT+ — школы программирования, разработки игр и дизайна</p>
-        </li>
-        <li class="partner">
-          <div class="partner__logo"><img src="assets/partners/codework.svg" alt="CodeWork" width="187" height="82"></div>
-          <p class="partner__caption">«CodeWork» — клуб спортивного программирования</p>
-        </li>
-        <li class="partner">
-          <div class="partner__logo"><img src="assets/partners/kudryashka.webp" alt="Студия груминга «Кудряшка»" width="150" height="83"></div>
-          <p class="partner__caption">«Кудряшка» — студия груминга</p>
-        </li>
-        <li class="partner">
-          <div class="partner__logo"><img src="assets/partners/slavda.webp" alt="Славда" width="160" height="80"></div>
-          <p class="partner__caption">«Славда» — российский бренд питьевой и минеральной воды</p>
-        </li>
-        <li class="partner">
-          <div class="partner__logo"><img src="assets/partners/enigma.webp" alt="Клуб игры в мафию «Энигма»" width="80" height="80"></div>
-          <p class="partner__caption">«Энигма» — клуб игры в мафию</p>
-        </li>
-      </ul>
+      <!-- Партнёры подставляются из partners.js: там один массив, где видно,
+           кого показывать, а кого скрыть (hidden: true). -->
+      <ul class="partners__grid" data-partners></ul>
+      <noscript>
+        <p class="partners__fallback">Логотипы партнёров: «Школа 21», ALT+, «CodeWork», «Кудряшка», «Энигма».</p>
+      </noscript>
     </div>
   </section>
 
@@ -257,7 +253,7 @@
           <p class="footer__text">Дальневосточный новогодний чемпионат по спортивному программированию · 26 декабря 2026 · Хабаровск, Владивосток, Петропавловск-Камчатский</p>
         </div>
         <div class="footer__links">
-          <a class="tg-card" href="https://t.me/repeared_apple">
+          <a class="tg-card" href="https://t.me/sportcode_dv">
             <img src="assets/cat-three.webp" alt="" aria-hidden="true">
             <span>Telegram группы</span>
           </a>
@@ -275,6 +271,7 @@
   </footer>
 </main>
 
+<script src="partners.js" defer></script>
 <script src="main.js" defer></script>
 </body>
 </html>
