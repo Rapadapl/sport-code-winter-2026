@@ -406,7 +406,7 @@ ol {
 }
 
 .hero__sticker--keyboard {
-  height: clamp(44px, 4.4vw, 60px);
+  height: clamp(56px, 5.6vw, 78px);
   right: clamp(12px, 4.4vw, 62px);
   bottom: clamp(28px, 5vw, 66px);
   --depth: 1.1;
@@ -415,7 +415,7 @@ ol {
 }
 
 .hero__sticker--code {
-  height: clamp(44px, 4.4vw, 60px);
+  height: clamp(56px, 5.6vw, 78px);
   left: clamp(12px, 4.4vw, 62px);
   bottom: clamp(28px, 5vw, 66px);
   --depth: 1.25;
