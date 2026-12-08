@@ -118,8 +118,13 @@
   var frame = null;
 
   function apply() {
-    panel.style.setProperty('--bg-x', currentX.toFixed(2) + 'px');
-    panel.style.setProperty('--bg-y', currentY.toFixed(2) + 'px');
+    var x = currentX.toFixed(2) + 'px';
+    var y = currentY.toFixed(2) + 'px';
+    panel.style.setProperty('--bg-x', x);
+    panel.style.setProperty('--bg-y', y);
+    // Стикеры уплывают от курсора; величину усиления задаёт их --depth.
+    panel.style.setProperty('--shift-x', x);
+    panel.style.setProperty('--shift-y', y);
   }
 
   function step() {

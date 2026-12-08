@@ -325,7 +325,6 @@ ol {
   justify-content: center;
   gap: 6px;
   aspect-ratio: 1;
-  perspective: 480px;
   padding: 18px 8px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -338,33 +337,23 @@ ol {
   font-weight: 700;
   line-height: 1;
   font-variant-numeric: tabular-nums;
-  transform-origin: 50% 0;
+  transform-origin: 50% 50%;
   backface-visibility: hidden;
 }
 
-/* Смена цифры — как отрыв листа календаря: вниз-вперёд и обратно. */
+/* Смена цифры — прокрут вокруг своей горизонтальной оси, как лист. */
 .count__num--flip {
-  animation: count-flip 0.46s cubic-bezier(0.45, 0.05, 0.25, 1);
+  animation: count-flip 0.34s cubic-bezier(0.2, 0.75, 0.25, 1);
 }
 
 @keyframes count-flip {
   0% {
-    transform: rotateX(0deg);
-    opacity: 1;
-  }
-
-  48% {
-    transform: rotateX(-88deg) scaleY(0.94);
-    opacity: 0.35;
-  }
-
-  52% {
-    transform: rotateX(88deg) scaleY(0.94);
-    opacity: 0.35;
+    transform: perspective(520px) rotateX(-90deg);
+    opacity: 0.3;
   }
 
   100% {
-    transform: rotateX(0deg);
+    transform: perspective(520px) rotateX(0deg);
     opacity: 1;
   }
 }
@@ -377,6 +366,7 @@ ol {
 .hero__sticker {
   position: absolute;
   z-index: 1;
+  --depth: 1.4;
   width: auto;
   pointer-events: none;
   filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.45));
@@ -387,80 +377,36 @@ ol {
   height: clamp(84px, 10vw, 140px);
   left: clamp(12px, 4.4vw, 62px);
   top: clamp(28px, 6vw, 84px);
-  transform: rotate(-18deg);
-  animation: sticker-float-a 9s ease-in-out infinite;
+  --depth: 1.5;
+  transform: rotate(-18deg)
+    translate3d(calc(var(--shift-x, 0px) * var(--depth)), calc(var(--shift-y, 0px) * var(--depth)), 0);
 }
 
 .hero__sticker--it {
   height: clamp(84px, 10vw, 140px);
   right: clamp(12px, 4.4vw, 62px);
   top: clamp(28px, 4vw, 56px);
-  transform: rotate(15deg);
-  animation: sticker-float-b 11s ease-in-out infinite;
-  animation-delay: -3.2s;
+  --depth: 1.7;
+  transform: rotate(15deg)
+    translate3d(calc(var(--shift-x, 0px) * var(--depth)), calc(var(--shift-y, 0px) * var(--depth)), 0);
 }
 
 .hero__sticker--keyboard {
   height: clamp(44px, 4.4vw, 60px);
   right: clamp(12px, 4.4vw, 62px);
   bottom: clamp(28px, 5vw, 66px);
-  transform: rotate(-12deg);
-  animation: sticker-float-c 8s ease-in-out infinite;
-  animation-delay: -1.6s;
+  --depth: 1.1;
+  transform: rotate(-12deg)
+    translate3d(calc(var(--shift-x, 0px) * var(--depth)), calc(var(--shift-y, 0px) * var(--depth)), 0);
 }
 
 .hero__sticker--code {
   height: clamp(44px, 4.4vw, 60px);
   left: clamp(12px, 4.4vw, 62px);
   bottom: clamp(28px, 5vw, 66px);
-  transform: rotate(14deg);
-  animation: sticker-float-d 10s ease-in-out infinite;
-  animation-delay: -4.4s;
-}
-
-/* Плавание стикеров: наклон из базового правила сохраняется. */
-@keyframes sticker-float-a {
-  0%,
-  100% {
-    transform: rotate(-18deg) translate3d(0, 0, 0);
-  }
-
-  50% {
-    transform: rotate(-16.5deg) translate3d(0, -9px, 0);
-  }
-}
-
-@keyframes sticker-float-b {
-  0%,
-  100% {
-    transform: rotate(15deg) translate3d(0, 0, 0);
-  }
-
-  50% {
-    transform: rotate(13.5deg) translate3d(0, -11px, 0);
-  }
-}
-
-@keyframes sticker-float-c {
-  0%,
-  100% {
-    transform: rotate(-12deg) translate3d(0, 0, 0);
-  }
-
-  50% {
-    transform: rotate(-13deg) translate3d(0, 7px, 0);
-  }
-}
-
-@keyframes sticker-float-d {
-  0%,
-  100% {
-    transform: rotate(14deg) translate3d(0, 0, 0);
-  }
-
-  50% {
-    transform: rotate(12.5deg) translate3d(0, 8px, 0);
-  }
+  --depth: 1.25;
+  transform: rotate(14deg)
+    translate3d(calc(var(--shift-x, 0px) * var(--depth)), calc(var(--shift-y, 0px) * var(--depth)), 0);
 }
 
 /* ---------- секции ---------- */
