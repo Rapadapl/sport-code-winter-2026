@@ -566,9 +566,9 @@ ol {
 }
 
 .cards--teams .card__art {
-  height: auto;
-  width: 76%;
-  max-height: 180px;
+  height: calc(var(--art-h, 150px) * var(--art-k, 1));
+  width: auto;
+  max-height: none;
   left: 50%;
   right: auto;
   bottom: 10px;
@@ -576,14 +576,22 @@ ol {
   object-position: bottom center;
 }
 
-.cards--teams .card__art[src$="cat-eyes.webp"],
-.cards--teams .card__art[src$="cat-newbie.webp"],
+/* Высота кадра подобрана по доле рисунка в картинке, чтобы сами головы на всех
+   карточках зачётов были примерно одного размера (~115px). */
+.cards--teams .card__art[src$="cat-three-heads.webp"] {
+  --art-h: 116px;
+}
+
 .cards--teams .card__art[src$="cat-face.webp"] {
-  width: 46%;
-  max-height: 150px;
-  left: 50%;
-  right: auto;
-  transform: translateX(-50%);
+  --art-h: 138px;
+}
+
+.cards--teams .card__art[src$="cat-eyes.webp"] {
+  --art-h: 173px;
+}
+
+.cards--teams .card__art[src$="cat-newbie.webp"] {
+  --art-h: 129px;
 }
 
 /* ---------- кнопка ---------- */
@@ -1401,15 +1409,8 @@ ol {
     grid-template-columns: 1fr;
   }
 
-  .cards--teams .card__art,
-  .cards--teams .card__art[src$="cat-eyes.webp"],
-  .cards--teams .card__art[src$="cat-newbie.webp"],
-  .cards--teams .card__art[src$="cat-face.webp"] {
-    width: 60%;
-    max-height: 170px;
-    right: auto;
-    left: 50%;
-    transform: translateX(-50%);
+  .cards--teams .card__art {
+    --art-k: 0.95;
   }
 
   .partners__grid {
@@ -1576,13 +1577,8 @@ ol {
     right: 12px;
   }
 
-  .cards--teams .card__art,
-  .cards--teams .card__art[src$="cat-eyes.webp"],
-  .cards--teams .card__art[src$="cat-newbie.webp"],
-  .cards--teams .card__art[src$="cat-face.webp"] {
-    width: auto;
-    height: 132px;
-    right: 12px;
+  .cards--teams .card__art {
+    --art-k: 0.8;
     bottom: 8px;
   }
 }
