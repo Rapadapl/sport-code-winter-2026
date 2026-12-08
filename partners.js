@@ -41,6 +41,11 @@ window.PARTNERS = [
     hidden: true
   },
   {
+    logo: 'assets/partners/dzhetlag.webp',
+    name: 'Джетлаг',
+    caption: '«Джетлаг» — новое медиа с Камчатки'
+  },
+  {
     logo: 'assets/partners/enigma.webp',
     name: 'Клуб игры в мафию «Энигма»',
     caption: '«Энигма» — клуб игры в мафию'
