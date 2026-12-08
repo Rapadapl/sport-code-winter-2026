@@ -22,7 +22,8 @@ window.PARTNERS = [
   {
     logo: 'assets/partners/altplus.svg',
     name: 'ALT+',
-    caption: 'ALT+ — школы программирования, разработки игр и дизайна'
+    caption: 'ALT+ — школы программирования, разработки игр и дизайна',
+    url: 'https://alt-plus-school.ru'
   },
   {
     logo: 'assets/partners/codework.svg',
