@@ -662,7 +662,6 @@ ol {
 .city__meta {
   margin-top: clamp(18px, 2vw, 28px);
   padding-bottom: 10px;
-  max-width: 640px;
 }
 
 .city__meta > div,
@@ -685,7 +684,7 @@ ol {
 }
 
 .city__rows span:last-child {
-  text-align: right;
+  text-align: left;
 }
 
 .city__rows {
