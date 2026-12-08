@@ -856,7 +856,7 @@ ol {
   flex-wrap: wrap;
 }
 
-.tg-card {
+.social-card {
   display: flex;
   flex-direction: column;
   width: 168px;
@@ -867,12 +867,12 @@ ol {
   transition: border-color 0.18s ease, background 0.18s ease;
 }
 
-.tg-card:hover {
+.social-card:hover {
   border-color: rgba(203, 164, 133, 0.6);
   background: rgba(56, 70, 45, 0.32);
 }
 
-.tg-card img {
+.social-card img {
   height: 104px;
   width: 100%;
   object-fit: cover;
@@ -880,10 +880,34 @@ ol {
   background: rgba(56, 70, 45, 0.35);
 }
 
-.tg-card span {
-  padding: 10px 14px 14px;
+.social-card span {
+  padding: 10px 14px 6px;
   font-size: 14px;
   line-height: 1.35;
+}
+
+.social-card__links {
+  display: flex;
+  gap: 8px;
+  padding: 0 14px 14px;
+}
+
+.social-card__links a {
+  flex: 1 1 0;
+  text-align: center;
+  padding: 6px 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--white);
+  background: rgba(56, 70, 45, 0.55);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.social-card__links a:hover {
+  background: rgba(203, 164, 133, 0.25);
+  border-color: rgba(203, 164, 133, 0.6);
 }
 
 .footer__bottom {
@@ -1171,7 +1195,7 @@ ol {
     width: 100%;
   }
 
-  .tg-card {
+  .social-card {
     flex: 1 1 140px;
     width: auto;
   }
