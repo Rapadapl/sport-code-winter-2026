@@ -959,6 +959,16 @@ ol {
   outline-offset: 6px;
 }
 
+/* Отклик на нажатие: работает и на тач-экранах и не залипает после тапа. */
+.partner__link:active {
+  transform: scale(0.97);
+  transition-duration: 0.08s;
+}
+
+.partner__link:active .partner__caption {
+  color: var(--ink);
+}
+
 .apply__note {
   font-size: 12px;
   line-height: 1.5;
@@ -1060,6 +1070,10 @@ ol {
 @media (hover: hover) and (pointer: fine) {
   .partner__link:hover {
     transform: translateY(-4px);
+  }
+
+  .partner__link:hover:active {
+    transform: translateY(-2px) scale(0.98);
   }
 
   .partner__link:hover .partner__logo img {
