@@ -25,6 +25,14 @@
     return n < 10 ? '0' + n : String(n);
   }
 
+  var shown = {};
+
+  function flip(el) {
+    el.classList.remove('count__num--flip');
+    void el.offsetWidth;
+    el.classList.add('count__num--flip');
+  }
+
   function render() {
     var left = target - Date.now();
     if (left < 0) left = 0;
@@ -39,7 +47,12 @@
 
     for (var i = 0; i < fields.length; i++) {
       var key = fields[i].getAttribute('data-cd');
-      fields[i].textContent = pad(values[key]);
+      var next = pad(values[key]);
+      if (fields[i].textContent === next) continue;
+      fields[i].textContent = next;
+      // Переворот цифры как лист календаря — только при реальной смене.
+      if (shown[key] !== undefined) flip(fields[i]);
+      shown[key] = next;
     }
 
     for (var j = 0; j < labels.length; j++) {
@@ -84,5 +97,61 @@
   document.addEventListener('click', function (event) {
     if (!top.classList.contains('top--open')) return;
     if (!top.contains(event.target)) setOpen(false);
+  });
+})();
+
+// Фон героя слегка едет за мышью: сетка смещается на пару пикселей.
+(function () {
+  var panel = document.querySelector('.hero__panel');
+  if (!panel) return;
+
+  var fine = window.matchMedia('(hover: hover) and (pointer: fine)');
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (!fine.matches || calm.matches) return;
+
+  var MAX_X = 16;
+  var MAX_Y = 12;
+  var targetX = 0;
+  var targetY = 0;
+  var currentX = 0;
+  var currentY = 0;
+  var frame = null;
+
+  function apply() {
+    panel.style.setProperty('--bg-x', currentX.toFixed(2) + 'px');
+    panel.style.setProperty('--bg-y', currentY.toFixed(2) + 'px');
+  }
+
+  function step() {
+    currentX += (targetX - currentX) * 0.12;
+    currentY += (targetY - currentY) * 0.12;
+    apply();
+
+    if (Math.abs(targetX - currentX) < 0.05 && Math.abs(targetY - currentY) < 0.05) {
+      currentX = targetX;
+      currentY = targetY;
+      apply();
+      frame = null;
+      return;
+    }
+
+    frame = requestAnimationFrame(step);
+  }
+
+  function run() {
+    if (!frame) frame = requestAnimationFrame(step);
+  }
+
+  panel.addEventListener('pointermove', function (event) {
+    var rect = panel.getBoundingClientRect();
+    targetX = ((event.clientX - rect.left) / rect.width - 0.5) * -2 * MAX_X;
+    targetY = ((event.clientY - rect.top) / rect.height - 0.5) * -2 * MAX_Y;
+    run();
+  });
+
+  panel.addEventListener('pointerleave', function () {
+    targetX = 0;
+    targetY = 0;
+    run();
   });
 })();
