@@ -250,8 +250,9 @@ ol {
   background: var(--red);
   border-radius: 200px;
   padding: 4px 16px;
-  font-family: var(--font-alt);
-  font-size: clamp(14px, 1.5vw, 20px);
+  font-family: var(--font-calypso);
+  font-weight: 400;
+  font-size: clamp(15px, 1.7vw, 22px);
   line-height: 1.1;
   color: var(--white);
 }
@@ -318,8 +319,9 @@ ol {
   background: var(--red);
   border-radius: 200px;
   padding: 4px 16px;
-  font-family: var(--font-alt);
-  font-size: clamp(14px, 1.5vw, 20px);
+  font-family: var(--font-calypso);
+  font-weight: 400;
+  font-size: clamp(15px, 1.7vw, 22px);
   line-height: 1.1;
   white-space: nowrap;
 }
