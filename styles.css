@@ -21,6 +21,17 @@
   --maxw: 1440px;
   --font: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-alt: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-calypso: "Calypso", "Inter", system-ui, sans-serif;
+}
+
+/* Calypso — свободный шрифт Karyna Manukian (личное и коммерческое
+   использование), с кириллицей. Используется для подзаголовка в шапке. */
+@font-face {
+  font-family: "Calypso";
+  src: url("assets/fonts/calypso.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
 *,
@@ -255,8 +266,9 @@ ol {
 
 .hero__sub {
   margin-top: 12px;
-  font-family: var(--font-alt);
-  font-size: clamp(17px, 1.9vw, 24px);
+  font-family: var(--font-calypso);
+  font-weight: 400;
+  font-size: clamp(20px, 2.2vw, 30px);
   line-height: 1.25;
   color: var(--white);
 }
