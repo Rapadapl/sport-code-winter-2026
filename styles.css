@@ -791,7 +791,7 @@ ol {
 }
 
 .faq__item {
-  padding: 18px 20px;
+  padding: 0;
   border: 1px solid var(--line);
   border-radius: 18px;
   background: var(--surface);
@@ -801,6 +801,7 @@ ol {
   display: flex;
   justify-content: space-between;
   gap: 12px;
+  padding: 18px 20px;
   font-size: 16px;
   font-weight: 600;
   line-height: 1.35;
@@ -825,7 +826,8 @@ ol {
 }
 
 .faq__item p {
-  margin-top: 10px;
+  margin: 0;
+  padding: 4px 20px 18px;
   font-size: 15px;
   line-height: 1.55;
   color: var(--muted);
