@@ -16,7 +16,8 @@ window.PARTNERS = [
   {
     logo: 'assets/partners/shkola21.svg',
     name: 'Школа 21',
-    caption: '«Школа 21» — бесплатная школа цифровых технологий от Сбера'
+    caption: '«Школа 21» — бесплатная школа цифровых технологий от Сбера',
+    url: 'https://21-school.ru/'
   },
   {
     logo: 'assets/partners/altplus.svg',
@@ -26,12 +27,14 @@ window.PARTNERS = [
   {
     logo: 'assets/partners/codework.svg',
     name: 'CodeWork',
-    caption: '«CodeWork» — клуб спортивного программирования'
+    caption: '«CodeWork» — клуб спортивного программирования',
+    url: 'https://vk.ru/fefucodework'
   },
   {
     logo: 'assets/partners/kudryashka.webp',
     name: 'Студия груминга «Кудряшка»',
-    caption: '«Кудряшка» — студия груминга'
+    caption: '«Кудряшка» — студия груминга',
+    url: 'https://2gis.ru/khabarovsk/firm/70000001078921290'
   },
   {
     // Славда пока не в списке партнёров — договорённости ещё нет.
@@ -43,12 +46,14 @@ window.PARTNERS = [
   {
     logo: 'assets/partners/dzhetlag.webp',
     name: 'Джетлаг',
-    caption: '«Джетлаг» — новое медиа с Камчатки'
+    caption: '«Джетлаг» — новое медиа с Камчатки',
+    url: 'https://t.me/jetlag_kamchatka'
   },
   {
     logo: 'assets/partners/enigma.webp',
     name: 'Клуб игры в мафию «Энигма»',
-    caption: '«Энигма» — клуб игры в мафию'
+    caption: '«Энигма» — клуб игры в мафию',
+    url: 'https://vk.ru/enigmamafkhv'
   }
 ];
 
@@ -64,7 +69,7 @@ window.PARTNERS = [
     var inner = '<div class="partner__logo">' + logo + '</div>' + caption;
 
     if (p.url) {
-      return '<li class="partner"><a class="partner__link" href="' + p.url + '">' + inner + '</a></li>';
+      return '<li class="partner"><a class="partner__link" href="' + p.url + '" target="_blank" rel="noopener">' + inner + '</a></li>';
     }
     return '<li class="partner">' + inner + '</li>';
   }).join('');
