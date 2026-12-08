@@ -577,6 +577,7 @@ ol {
 }
 
 .cards--teams .card__art[src$="cat-eyes.webp"],
+.cards--teams .card__art[src$="cat-newbie.webp"],
 .cards--teams .card__art[src$="cat-face.webp"] {
   width: 46%;
   max-height: 150px;
@@ -1402,6 +1403,7 @@ ol {
 
   .cards--teams .card__art,
   .cards--teams .card__art[src$="cat-eyes.webp"],
+  .cards--teams .card__art[src$="cat-newbie.webp"],
   .cards--teams .card__art[src$="cat-face.webp"] {
     width: 60%;
     max-height: 170px;
@@ -1576,6 +1578,7 @@ ol {
 
   .cards--teams .card__art,
   .cards--teams .card__art[src$="cat-eyes.webp"],
+  .cards--teams .card__art[src$="cat-newbie.webp"],
   .cards--teams .card__art[src$="cat-face.webp"] {
     width: auto;
     height: 132px;
