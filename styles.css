@@ -121,6 +121,14 @@ ol {
   height: 21px;
 }
 
+.top__cta {
+  margin-left: auto;
+  align-self: center;
+  min-height: 40px;
+  padding: 9px 18px;
+  font-size: 14px;
+}
+
 .nav {
   display: flex;
   align-items: center;
@@ -1076,6 +1084,11 @@ ol {
 @media (max-width: 680px) {
   .top__inner {
     gap: 12px;
+  }
+
+  .top__cta {
+    padding: 8px 14px;
+    font-size: 13px;
   }
 
   .logo__mark {
