@@ -1,4 +1,4 @@
-// Обратный отсчёт до старта чемпионата: 26 декабря 2026, Хабаровск (UTC+10).
+// Обратный отсчёт до дня чемпионата: 26 декабря 2026 (UTC+10).
 (function () {
   var target = new Date('2026-12-26T00:00:00+10:00').getTime();
   var fields = document.querySelectorAll('[data-cd]');
@@ -50,4 +50,39 @@
 
   render();
   setInterval(render, 1000);
+})();
+
+// Мобильное меню: открытие по кнопке, закрытие по ссылке, Escape и клику вне.
+(function () {
+  var top = document.querySelector('.top');
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('site-nav');
+
+  if (!top || !toggle || !nav) return;
+
+  function setOpen(open) {
+    top.classList.toggle('top--open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+  }
+
+  toggle.addEventListener('click', function () {
+    setOpen(!top.classList.contains('top--open'));
+  });
+
+  nav.addEventListener('click', function (event) {
+    if (event.target.closest('a')) setOpen(false);
+  });
+
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && top.classList.contains('top--open')) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+
+  document.addEventListener('click', function (event) {
+    if (!top.classList.contains('top--open')) return;
+    if (!top.contains(event.target)) setOpen(false);
+  });
 })();

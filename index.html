@@ -11,6 +11,50 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="canonical" href="https://new-year.sp-khv.ru/">
+<meta name="theme-color" content="#070f0c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Дальневосточный новогодний чемпионат">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Дальневосточный новогодний чемпионат по спортивному программированию">
+<meta property="og:description" content="26 декабря 2026, Хабаровск, Владивосток и Петропавловск-Камчатский. Пять часов, тринадцать задач, формат ICPC. Команды до трёх человек, школьный и общий зачёты и отдельный дивизион для новичков.">
+<meta property="og:url" content="https://new-year.sp-khv.ru/">
+<meta property="og:image" content="https://new-year.sp-khv.ru/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Новогодний чемпионат по спортивному программированию — 26 декабря 2026">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Дальневосточный новогодний чемпионат по спортивному программированию">
+<meta name="twitter:description" content="26 декабря 2026, три города, формат ICPC. Школьный и общий зачёты и отдельный дивизион для новичков.">
+<meta name="twitter:image" content="https://new-year.sp-khv.ru/assets/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Дальневосточный новогодний чемпионат по спортивному программированию",
+  "description": "Новогодний чемпионат по спортивному программированию: 5 часов, 13 задач, формат ICPC. Школьный и общий зачёты, отдельный дивизион для новичков.",
+  "startDate": "2026-12-26T00:00:00+10:00",
+  "endDate": "2026-12-26T23:59:59+10:00",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "https://new-year.sp-khv.ru/assets/og-image.png",
+  "url": "https://new-year.sp-khv.ru/",
+  "location": [
+    {"@type": "Place", "name": "Школа 21, Хабаровск", "address": {"@type": "PostalAddress", "addressLocality": "Хабаровск", "addressCountry": "RU"}},
+    {"@type": "Place", "name": "ДВФУ, Владивосток", "address": {"@type": "PostalAddress", "addressLocality": "Владивосток", "addressCountry": "RU"}},
+    {"@type": "Place", "name": "Школа 21, Петропавловск-Камчатский", "address": {"@type": "PostalAddress", "addressLocality": "Петропавловск-Камчатский", "addressCountry": "RU"}}
+  ],
+  "organizer": {"@type": "Person", "name": "Лысенко Денис Сергеевич"},
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "RUB",
+    "availability": "https://schema.org/InStock",
+    "validThrough": "2026-12-21T23:59:59+10:00",
+    "url": "https://forms.yandex.ru/cloud/6b164bbcc45c0794bbc9bd97"
+  }
+}
+</script>
 </head>
 <body>
 
@@ -20,13 +64,17 @@
       <img class="logo__mark" src="assets/logo-mark.webp" alt="" width="40" height="28">
       <img class="logo__word" src="assets/logo-wordmark.svg" alt="Спортивное программирование" width="108" height="21">
     </a>
-    <nav class="nav" aria-label="Разделы страницы">
+    <nav class="nav" id="site-nav" aria-label="Разделы страницы">
       <a href="#format">Формат и правила</a>
       <a href="#teams">Команды и зачёты</a>
       <a href="#schedule">Расписание</a>
+      <a href="#faq">Вопросы</a>
       <a href="#partners">Партнёры</a>
     </nav>
     <a class="btn top__cta" href="https://forms.yandex.ru/cloud/6b164bbcc45c0794bbc9bd97" data-form-link>Зарегистрироваться</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
 
@@ -58,6 +106,12 @@
             <div class="count__box"><span class="count__num" data-cd="seconds">00</span><span class="count__label" data-cd-label="seconds">секунд</span></div>
           </div>
         </div>
+
+        <div class="hero__actions">
+          <a class="btn" href="https://forms.yandex.ru/cloud/6b164bbcc45c0794bbc9bd97" data-form-link>Зарегистрироваться</a>
+          <a class="btn btn--ghost" href="#format">Как проходит</a>
+        </div>
+        <p class="hero__deadline">Заявки принимаем до 21 декабря</p>
       </div>
     </div>
   </section>
@@ -70,8 +124,8 @@
 
     <div class="cards cards--format">
       <article class="card">
-        <img class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
-        <img class="card__art" src="assets/cat-hourglass.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__art" src="assets/cat-hourglass.webp" alt="" aria-hidden="true">
         <div class="card__body">
           <h3>5 часов</h3>
           <p>Один непрерывный тур: пять часов на весь набор задач.</p>
@@ -79,8 +133,8 @@
       </article>
 
       <article class="card">
-        <img class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
-        <img class="card__art" src="assets/cat-list.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__art" src="assets/cat-list.webp" alt="" aria-hidden="true">
         <div class="card__body">
           <h3>13 задач</h3>
           <p>От разминочных до тех, над которыми придётся сидеть до конца.</p>
@@ -88,8 +142,8 @@
       </article>
 
       <article class="card">
-        <img class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
-        <img class="card__art" src="assets/cat-thinking.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__art" src="assets/cat-thinking.webp" alt="" aria-hidden="true">
         <div class="card__body">
           <h3>ICPC</h3>
           <p>Алгоритмы, структуры данных и аккуратный код. Никаких частичных баллов.</p>
@@ -97,8 +151,8 @@
       </article>
 
       <article class="card">
-        <img class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
-        <img class="card__art" src="assets/cat-angry.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__art" src="assets/cat-angry.webp" alt="" aria-hidden="true">
         <div class="card__body">
           <h3>Без нейросетей</h3>
           <p>Нейросети и генеративный ИИ использовать нельзя — только вы и компилятор.</p>
@@ -111,15 +165,15 @@
     <div class="section__head section__head--row">
       <div>
         <h2 id="teams-title">Команды и зачёты</h2>
-        <p class="section__lead">Зачёт выбирается в форме регистрации: школьный — если вы ещё учитесь в школе, общий — для всех остальных. Новичкам — отдельный дивизион вне зачёта: задачи заметно легче, результаты не идут в общий и школьный зачёт.</p>
+        <p class="section__lead">Зачёт выбирается в форме регистрации: школьный — если вы ещё учитесь в школе, общий — для всех остальных. Новичкам — отдельный дивизион вне зачёта: задачи заметно легче, результаты не идут в общий и школьный зачёт. Если участвуете впервые, отметьте это в форме — мы запишем вас в дивизион новичков.</p>
       </div>
       <a class="btn" href="https://forms.yandex.ru/cloud/6b164bbcc45c0794bbc9bd97" data-form-link>Зарегистрироваться</a>
     </div>
 
     <div class="cards cards--teams">
       <article class="card card--tall">
-        <img class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
-        <img class="card__art" src="assets/cat-three-heads.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__art" src="assets/cat-three-heads.webp" alt="" aria-hidden="true">
         <div class="card__body">
           <h3>до 3 человек</h3>
           <p>Команду можно собрать любую — от одного участника до трёх.</p>
@@ -127,8 +181,8 @@
       </article>
 
       <article class="card card--tall">
-        <img class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
-        <img class="card__art" src="assets/cat-face.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__art" src="assets/cat-face.webp" alt="" aria-hidden="true">
         <div class="card__body">
           <h3>Общий зачёт</h3>
           <p>Для студентов, взрослых и всех остальных участников.</p>
@@ -136,8 +190,8 @@
       </article>
 
       <article class="card card--tall">
-        <img class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
-        <img class="card__art" src="assets/cat-eyes.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__art" src="assets/cat-eyes.webp" alt="" aria-hidden="true">
         <div class="card__body">
           <h3>Школьный зачёт</h3>
           <p>Отдельные результаты для школьников — без сравнения со студентами и взрослыми.</p>
@@ -145,8 +199,8 @@
       </article>
 
       <article class="card card--tall">
-        <img class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
-        <img class="card__art" src="assets/cat-thinking.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__trees" src="assets/trees.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="card__art" src="assets/cat-thinking.webp" alt="" aria-hidden="true">
         <div class="card__body">
           <h3>Дивизион новичков</h3>
           <p>Вне зачёта — для тех, кто участвует впервые. Задачи заметно легче, результаты не идут в общий и школьный зачёт.</p>
@@ -158,12 +212,12 @@
   <section class="section" id="schedule" aria-labelledby="schedule-title">
     <div class="section__head">
       <h2 id="schedule-title">Расписание</h2>
-      <p class="section__lead">Чемпионат проходит очно — приехать нужно на площадку в своём городе. Адреса и точное время старта появятся вместе с расписанием.</p>
+      <p class="section__lead">Чемпионат проходит очно — приехать нужно на площадку в своём городе. Точное время старта в каждом городе своё: расписание появится до дня соревнования, следите за обновлениями в соцсетях.</p>
     </div>
 
     <div class="cities">
       <article class="city">
-        <img class="city__trees" src="assets/trees.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="city__trees" src="assets/trees.webp" alt="" aria-hidden="true">
         <h3 class="city__name">Хабаровск</h3>
         <dl class="city__meta">
           <div><dt>Часовой пояс</dt><dd>UTC+10</dd></div>
@@ -180,7 +234,7 @@
       </article>
 
       <article class="city">
-        <img class="city__trees" src="assets/trees.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="city__trees" src="assets/trees.webp" alt="" aria-hidden="true">
         <h3 class="city__name">Владивосток</h3>
         <dl class="city__meta">
           <div><dt>Часовой пояс</dt><dd>UTC+10</dd></div>
@@ -197,7 +251,7 @@
       </article>
 
       <article class="city">
-        <img class="city__trees" src="assets/trees.webp" alt="" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="city__trees" src="assets/trees.webp" alt="" aria-hidden="true">
         <h3 class="city__name">Петропавловск-Камчатский</h3>
         <dl class="city__meta">
           <div><dt>Часовой пояс</dt><dd>UTC+12</dd></div>
@@ -215,25 +269,99 @@
     </div>
   </section>
 
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="section__head">
+      <h2 id="faq-title">Частые вопросы</h2>
+      <p class="section__lead">Коротко о том, что чаще всего спрашивают перед первым чемпионатом. Если ответа нет — напишите организатору, мы поможем.</p>
+    </div>
+
+    <div class="faq">
+      <details class="faq__item">
+        <summary>Нужен ли опыт в спортивном программировании?</summary>
+        <p>Нет. Для тех, кто участвует впервые, есть отдельный дивизион новичков: задачи там заметно легче, а результаты не идут в общий и школьный зачёт. Просто отметьте это при регистрации.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary>Можно ли участвовать одному?</summary>
+        <p>Да. Команда может состоять из одного, двух или трёх человек — собирайте как удобно.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary>На чём решать задачи?</summary>
+        <p>Компьютеры выдадут на площадке. Свой ноутбук привозить не обязательно, но можно взять, если хотите работать в привычной среде.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary>Что взять с собой?</summary>
+        <p>Паспорт — на всякий случай. Еду и напитки можно взять с собой, если хотите. Всё остальное для участия будет на площадке.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary>Что получат участники?</summary>
+        <p>Грамоты и призы от спонсоров. А ещё пять часов задач, разбор и новогоднюю атмосферу.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary>Нужен ли аккаунт Яндекс Контеста?</summary>
+        <p>Да. Зарегистрируйтесь в <a href="https://contest.yandex.ru/" target="_blank" rel="noopener">Яндекс Контесте</a> со своей почты заранее — желательно до заполнения формы регистрации. Без аккаунта мы не сможем выдать доступ к задачам.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary>До какого числа можно зарегистрироваться?</summary>
+        <p>Заявки принимаем до 21 декабря. Лучше не откладывать: после этого мы соберём списки команд и подготовим доступы к платформе.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary>Как подтвердят участие?</summary>
+        <p>За день до чемпионата мы свяжемся с вами по указанной в форме соцсети и подтвердим участие. Доступ к соревновательной платформе выдадут уже на площадке.</p>
+      </details>
+
+      <details class="faq__item">
+        <summary>Куда писать с вопросами?</summary>
+        <p>Организатору: Telegram <a href="https://t.me/repeared_apple" target="_blank" rel="noopener">@repeared_apple</a> или Max — <a href="https://max.ru/u/f9LHodD0cOLvCce4RI4V6oWhkZymo1mJpJ5pinx5VXi1py5iTWIyepsygrQ" target="_blank" rel="noopener">личные сообщения</a>. Можно писать в группу чемпионата: <a href="https://t.me/sportcode_dv" target="_blank" rel="noopener">Telegram</a> или <a href="https://max.ru/channel_sportcode_dv" target="_blank" rel="noopener">Max</a>.</p>
+      </details>
+    </div>
+  </section>
+
   <section class="section" id="register" aria-labelledby="register-title">
     <div class="apply">
-      <img class="apply__trees" src="assets/trees.webp" alt="" aria-hidden="true">
-      <img class="apply__art" src="assets/cat-santa.webp" alt="" aria-hidden="true">
+      <img loading="lazy" decoding="async" class="apply__trees" src="assets/trees.webp" alt="" aria-hidden="true">
+      <img loading="lazy" decoding="async" class="apply__art" src="assets/cat-santa.webp" alt="" aria-hidden="true">
       <div class="apply__body">
         <h2 id="register-title">Заявка на участие</h2>
-        <p>Регистрация идёт через Яндекс Форму и занимает пару минут. После отправки формы мы свяжемся с вами по указанной соцсети и выдадим доступ к соревновательной платформе.</p>
+        <p>Регистрация идёт через Яндекс Форму и занимает пару минут. Заявки принимаем до 21 декабря. За день до чемпионата мы свяжемся с вами по указанной соцсети и подтвердим участие, а доступ к соревновательной платформе выдадим уже на площадке.</p>
+
+        <div class="apply__steps">
+          <div class="apply__step">
+            <span class="apply__step-num">1</span>
+            <div>
+              <p class="apply__step-title">Заранее зарегистрируйтесь в Яндекс Контесте</p>
+              <p>Со своей почты — желательно до заполнения формы. Без аккаунта мы не сможем выдать доступ к задачам. <a href="https://contest.yandex.ru/" target="_blank" rel="noopener">contest.yandex.ru</a></p>
+            </div>
+          </div>
+          <div class="apply__step">
+            <span class="apply__step-num">2</span>
+            <div>
+              <p class="apply__step-title">Заполните форму регистрации</p>
+              <p>Укажите город, состав команды, зачёт и почту, на которую зарегистрирован Контест.</p>
+            </div>
+          </div>
+        </div>
+
         <a class="btn" href="https://forms.yandex.ru/cloud/6b164bbcc45c0794bbc9bd97" data-form-link>Зарегистрироваться</a>
+        <p class="apply__deadline">Заявки принимаем до 21 декабря</p>
         <details class="apply__details">
           <summary>Что спросит форма</summary>
           <ol>
             <li>Город</li>
             <li>Школьная или студенческая (взрослая) команда</li>
+            <li>Участвуете ли вы впервые — для дивизиона новичков</li>
             <li>ФИО ответственного взрослого</li>
             <li>Контакт ответственного взрослого</li>
             <li>Аббревиатура учебного заведения (или прочерк)</li>
             <li>Название команды</li>
             <li>Соцсеть для связи (Telegram, VK или MAX)</li>
-            <li>Почта от Яндекс Контеста</li>
+            <li>Почта, указанная при регистрации в Яндекс Контесте</li>
             <li>Участники: ФИО, возраст и логин (никнейм) в проверяющей системе</li>
             <li>Согласие на обработку персональных данных</li>
           </ol>
@@ -260,12 +388,12 @@
     <div class="footer__inner">
       <div class="footer__top">
         <div class="footer__about">
-          <img class="footer__logo" src="assets/logo-full.svg" alt="Спортивное программирование" width="427" height="80">
+          <img loading="lazy" decoding="async" class="footer__logo" src="assets/logo-full.svg" alt="Спортивное программирование" width="427" height="80">
           <p class="footer__text">Дальневосточный новогодний чемпионат по спортивному программированию · 26 декабря 2026 · Хабаровск, Владивосток, Петропавловск-Камчатский</p>
         </div>
         <div class="footer__links">
           <div class="social-card">
-            <img src="assets/cat-three.webp" alt="" aria-hidden="true">
+            <img loading="lazy" decoding="async" src="assets/cat-three.webp" alt="" aria-hidden="true">
             <span>Соцсети группы</span>
             <div class="social-card__links">
               <a href="https://t.me/sportcode_dv">Telegram</a>
@@ -273,7 +401,7 @@
             </div>
           </div>
           <div class="social-card">
-            <img src="assets/cat-glasses.webp" alt="" aria-hidden="true">
+            <img loading="lazy" decoding="async" src="assets/cat-glasses.webp" alt="" aria-hidden="true">
             <span>Соцсети организатора</span>
             <div class="social-card__links">
               <a href="https://t.me/repeared_apple">Telegram</a>
