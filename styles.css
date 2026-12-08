@@ -138,18 +138,6 @@ ol {
   color: var(--white);
 }
 
-.top__tg {
-  margin-left: auto;
-  font-size: 16px;
-  color: var(--muted);
-  white-space: nowrap;
-  transition: color 0.18s ease;
-}
-
-.top__tg:hover {
-  color: var(--white);
-}
-
 /* ---------- герой ---------- */
 
 .hero {
@@ -1088,10 +1076,6 @@ ol {
 @media (max-width: 680px) {
   .top__inner {
     gap: 12px;
-  }
-
-  .top__tg {
-    font-size: 13px;
   }
 
   .logo__mark {
