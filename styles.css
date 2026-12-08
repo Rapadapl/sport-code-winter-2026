@@ -1104,10 +1104,10 @@ ol {
 }
 
 .social-card img {
-  height: 104px;
+  height: 128px;
   width: 100%;
-  object-fit: cover;
-  object-position: center 30%;
+  object-fit: contain;
+  object-position: center;
   background: rgba(56, 70, 45, 0.35);
 }
 
