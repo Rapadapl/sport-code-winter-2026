@@ -1048,7 +1048,8 @@ ol {
   transition: transform 0.25s ease, filter 0.25s ease;
 }
 
-.partner__logo img[src$="enigma.webp"] {
+.partner__logo img[src$="enigma.webp"],
+.partner__logo img[src$="kudryashka.webp"] {
   aspect-ratio: 1;
   border-radius: 50%;
   object-fit: cover;
